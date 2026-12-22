@@ -36,6 +36,9 @@ nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:15px;p
 .keys{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}.keys button{background:none;border-color:#ffffff90;width:46px;padding:0;font-size:21px;font-weight:800}.keys button[aria-pressed=true]{background:#fff;color:#a51f15}
 .tile{background:#fff;color:#171a33;border-radius:22px;box-shadow:0 12px 0 #8f1a12;aspect-ratio:1;width:min(100%,300px);margin:auto;display:grid;place-items:center;font-weight:800;font-size:clamp(130px,17vw,200px);line-height:1}
 video,iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}.vid{max-width:640px;margin-top:14px}
+figure{margin:14px 0}figcaption{font-size:14px;color:var(--soft);margin-top:6px}figcaption a{color:inherit}summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.les details,.gr details{max-width:640px}
+.steps{margin:14px 0 0;padding-left:22px;font-size:17px}.steps li{padding:3px 0}
+.first{background:#fff;color:#171a33;border-radius:14px;padding:16px 18px;margin-top:20px;max-width:460px;display:grid;gap:4px}.first span{font-weight:600;color:#a51f15}.first b{font-size:22px;line-height:1.25}.first .main{margin-top:10px}
 /* hoạt động */
 .act{max-width:620px;margin:auto;text-align:center}.act .big{font-size:clamp(46px,11vw,92px);font-weight:800;line-height:1.2;overflow-wrap:anywhere;margin:14px 0}.act .mid{font-size:clamp(28px,6vw,46px)}
 .track{height:10px;border-radius:5px;background:#ffffff30;overflow:hidden;margin:14px 0 22px}.track div{height:100%;background:var(--yel)}
